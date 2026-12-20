@@ -14,3 +14,10 @@ Real AI video generation is not connected. Text-to-video and image-to-video requ
 
 ## Publish with GitHub Pages
 In the repository, open **Settings → Pages**, select **Deploy from a branch**, choose **main** and **/(root)**, then save. After GitHub finishes deploying, the website URL will be `https://pubggold970-cyber.github.io/creatix-ai/`.
+
+
+## Free open-source model experiment
+
+A Google Colab notebook is available at [notebooks/CREATIX_AI_Free_Model_Test.ipynb](notebooks/CREATIX_AI_Free_Model_Test.ipynb). Open the notebook in GitHub and choose **Open in Colab** (or upload it to Colab). It checks GPU memory before downloading the Wan 2.2 TI2V-5B model.
+
+**Important limits:** this is a temporary personal experiment, not a live website backend. The official Wan 2.2 instructions specify at least 24 GB GPU VRAM for the 720p TI2V-5B setup. Free Colab GPU access is not guaranteed, so the notebook stops if the available GPU is below that threshold. A permanent public generation service will need reliable compute and a secure backend.
