@@ -1,0 +1,10 @@
+{
+  "name": "CREATIX AI",
+  "short_name": "CREATIX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0c1b",
+  "theme_color": "#101024",
+  "description": "Independent AI video creation workspace."
+}
